@@ -1,0 +1,3 @@
+*.py text eol=lf
+*.md text eol=lf
+bike_requirements.txt -text

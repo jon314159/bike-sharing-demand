@@ -1,0 +1,5 @@
+/.venv/
+__pycache__/
+/hour.csv
+/day.csv
+/*.zip

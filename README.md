@@ -45,6 +45,8 @@ python -m pip install -r bike_requirements.txt
 python bike_sharing_random_forest.py
 ```
 
-I used Python 3.14.7 and the [listed package versions](bike_requirements.txt). The script prints scores for the baseline and tuned Random Forests, the selected settings and the confusion matrix above. The [team comparison](https://jonathancapalbo.me/bike-sharing.html#models) includes the other models.
+I used Python 3.14.7 and the [listed package versions](bike_requirements.txt). The script calculates peak hours across all observed dates. It reports the mean validation F2 score for the selected settings and compares both forests on the reserved test hours. The confusion matrix and the 5 p.m. count use the tuned model. The [team comparison](https://jonathancapalbo.me/bike-sharing.html#models) includes the other models.
+
+Run `python -m unittest -v` to check the hourly calculations on small examples without downloading the dataset or training a model.
 
 I used H. Fanaee-T’s [Bike Sharing](https://doi.org/10.24432/C5W894) dataset (2013) from the UCI Machine Learning Repository, available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
